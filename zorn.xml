@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <remote name="zorn-device-trees" fetch="https://github.com/zorn-device-trees" revision="crDroid" />
+  <remote name="ajdeleverio" fetch="https://gitlab.com/ajdeleverio" revision="crDroid" />
+
+  <!-- Device -->
+  <project path="device/xiaomi/zorn" name="android_device_xiaomi_zorn" remote="zorn-device-trees" />
+  <project path="device/xiaomi/zorn-miuicamera" name="android_device_xiaomi_zorn-miuicamera" remote="zorn-device-trees" />
+
+  <!-- Hardware -->
+  <project path="hardware/xiaomi" name="android_hardware_xiaomi" remote="zorn-device-trees" />
+
+  <!-- Kernel -->
+  <project path="kernel/xiaomi/sm8650" name="android_kernel_xiaomi_sm8650" remote="zorn-device-trees" clone-depth="1" />
+  <project path="kernel/xiaomi/sm8650-devicetrees" name="android_kernel_xiaomi_sm8650-devicetrees" remote="zorn-device-trees" clone-depth="1" />
+  <project path="kernel/xiaomi/sm8650-modules" name="android_kernel_xiaomi_sm8650-modules" remote="zorn-device-trees" clone-depth="1" />
+
+  <!-- Vendor -->
+  <project path="vendor/xiaomi/zorn" name="android_vendor_xiaomi_zorn" remote="ajdeleverio" />
+  <project path="vendor/xiaomi/zorn-miuicamera" name="android_vendor_xiaomi_zorn-miuicamera" remote="ajdeleverio" />
+</manifest>
